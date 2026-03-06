@@ -1,0 +1,2 @@
+app/parkir/[id]/page.tsx(56,11): error TS2339: Property 'id' does not exist on type 'Record<string, string | string[]> | null'.
+app/providers.tsx(6,37): error TS7031: Binding element 'children' implicitly has an 'any' type.
